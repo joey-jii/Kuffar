@@ -298,7 +298,7 @@ class Game extends Phaser.Scene {
     }
     this.cameras.main.shake(300, .012);
     this.tweens.add({ targets: this.player, x: e.s.x, y: e.s.y, angle: 25, alpha: .2, duration: 600,
-      onComplete: () => show('You have been captured', [['Retry level', () => location.reload()], ['Level select', () => location.href = 'level-select.html']]) });
+      onComplete: () => show('Lmao caught', [['Retry level', () => location.reload()], ['Level select', () => location.href = 'level-select.html']]) });
   }
 
   escape() {
